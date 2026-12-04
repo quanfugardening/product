@@ -1341,13 +1341,28 @@ const PRODUCTS = [
   {
     id:'caiseshi',
     category:'granule',
-    name:'彩色石 好運石 彩油石 礦石',
+    name:'彩色石',
+    tags:['彩色石','彩油石','礦石','鋪面石','鋪底石'],
     description:'20kg 小粒中粒大粒',
     image:'images/caiseshi.jpg',
     images:['images/caiseshi.jpg', 'images/caiseshi2.jpg'],
     unit:'個',
     variants:[
       { label:'各尺寸',   basePrice:600, discounts:{ TTFF:600, LACS:600, TCGH:600, ESWS:600 } },
+    ]
+  },
+    {
+    id:'heiyaoshi',
+    category:'granule',
+    name:'黑曜石',
+    tags:['黑曜石','礦石','鋪面石','黑曜砂'],
+    description:'25kg',
+    image:'images/heiyaoshi.jpg',
+    images:['images/heiyaoshi.jpg', 'images/heiyaoshi2.jpg'],
+    unit:'個',
+    variants:[
+      { label:'1-2mm',   basePrice:420, discounts:{ TTFF:420, LACS:420, TCGH:420, ESWS:420 } },
+      { label:'2-4mm',   basePrice:440, discounts:{ TTFF:440, LACS:440, TCGH:440, ESWS:440 } },
     ]
   },
   {
@@ -3091,6 +3106,22 @@ const PRODUCTS = [
     variants:[
       { label:'25呎',   basePrice:320, discounts:{ TTFF:320, LACS:320, TCGH:320, ESWS:320 } },
       { label:'50呎',   basePrice:420, discounts:{ TTFF:420, LACS:420, TCGH:420, ESWS:420 } },
+    ]
+  },
+    {
+    id:'jiaoshuihu',
+    category:'hardware',
+    name:'灑水壺',
+    tags:['灑水壺', '噴水壺', '澆花壺', 'C1.5', '澆水壺'],
+    description:'1.5L，2.5L，大號5L，特大7L',
+    image:'images/jiaoshuihu.jpg',
+    images:['images/jiaoshuihu.jpg', 'images/jiaoshuihu2.jpg'],
+    unit:'個',
+    variants:[
+      { label:'1.5L',   basePrice:50, discounts:{ TTFF:50, LACS:50, TCGH:50, ESWS:50 } },
+      { label:'2.5L',   basePrice:60, discounts:{ TTFF:60, LACS:60, TCGH:60, ESWS:60 } },
+      { label:'5L',   basePrice:68, discounts:{ TTFF:68, LACS:68, TCGH:68, ESWS:68 } },
+      { label:'7L',   basePrice:204, discounts:{ TTFF:204, LACS:204, TCGH:204, ESWS:204 } },
     ]
   },
   {
